@@ -1,0 +1,17 @@
+body {
+     background-color: rgb(49, 143, 130);
+     font-family: 'Courier New', Courier, monospace;
+}
+
+h1{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: rgb(1, 5, 54);
+}
+
+.titulo-linguagem {
+
+    color: rgb(15, 231, 44);
+}
+.sublinhado {
+    text-decoration: underline;
+}
